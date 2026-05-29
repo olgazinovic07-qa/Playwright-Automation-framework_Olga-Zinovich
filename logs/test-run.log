@@ -1,0 +1,330 @@
+2026-05-29T08:07:50.758Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:52.507Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:52.611Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:07:52.612Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:07:52.882Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:07:53.002Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:07:53.429Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:07:53.430Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:07:53.430Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:07:53.899Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:07:53.900Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:07:54.793Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:55.058Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:56.336Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:07:56.337Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:07:56.491Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:07:56.582Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:07:56.583Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:07:56.659Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:07:56.804Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:07:56.804Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:07:56.816Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:07:56.913Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:07:56.977Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:07:56.979Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:07:56.978Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:07:56.978Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:07:57.120Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:07:57.123Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:07:57.121Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:07:57.668Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:07:57.668Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:07:57.668Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:07:57.713Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:57.753Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:07:57.754Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:07:57.754Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:07:57.903Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:07:57.903Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:07:58.146Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:07:58.146Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:07:58.521Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:07:58.521Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:07:58.626Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:07:58.627Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:07:58.712Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:07:58.766Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:07:58.966Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:59.076Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:07:59.077Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:07:59.077Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:07:59.169Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:07:59.169Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:07:59.233Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:07:59.233Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:07:59.693Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:07:59.710Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:00.115Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:00.116Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:00.258Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:00.310Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:00.548Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:08:00.548Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:00.548Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:00.743Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:00.743Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:00.797Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:00.797Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:00.880Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:08:00.880Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:08:00.926Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:00.954Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:01.002Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:01.002Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:01.214Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:01.241Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:01.242Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:01.242Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:01.291Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:01.353Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:01.353Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:01.427Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:01.428Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:01.517Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:01.518Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:01.551Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:01.584Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:01.610Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:01.610Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:01.691Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:01.691Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:01.727Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:01.727Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:01.727Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:01.767Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:01.931Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:02.093Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:02.093Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:02.452Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:02.453Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:02.789Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:02.790Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:02.822Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:02.863Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:02.916Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:02.917Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:02.930Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:02.930Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:03.031Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:03.072Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:03.185Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:03.186Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:03.276Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:03.276Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:03.276Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:03.452Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:03.454Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:03.577Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:03.601Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:03.601Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:03.755Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:03.755Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:03.824Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:03.872Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:03.919Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:03.919Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:04.026Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:04.027Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:04.114Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:06.370Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:07.100Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:08.161Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:08.162Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:08.244Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:08.271Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:08.446Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:08.788Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:08.789Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:08.902Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:08.973Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:09.334Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:09.887Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:11.057Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:11.079Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:11.079Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:11.165Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:11.178Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:11.217Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:11.374Z [Playwright-Tests] info: Running test: should sort products by price (low to high)
+2026-05-29T08:08:12.275Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:12.275Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:12.422Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:12.459Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:12.871Z [Playwright-Tests] info: Running test: should sort products by price (low to high)
+2026-05-29T08:08:12.948Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:12.948Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:13.477Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:13.530Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:13.743Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:15.377Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:16.295Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:16.295Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:16.402Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:16.437Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:16.610Z [Playwright-Tests] info: Running test: should sort products by price (low to high)
+2026-05-29T08:08:34.102Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:34.138Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:35.069Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:35.070Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:35.155Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:35.181Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:35.321Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:08:35.321Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:35.322Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:35.366Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:35.367Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:35.800Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:36.593Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:36.594Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:36.713Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:36.776Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:36.955Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:37.131Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:08:37.132Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:37.132Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:37.575Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:37.576Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:38.337Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:38.337Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:38.407Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:38.449Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:38.586Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:08:38.586Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:38.586Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:38.700Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:38.701Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:38.776Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:38.812Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:08:38.813Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:08:39.195Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:39.524Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:39.525Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:39.674Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:39.718Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:39.913Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:08:39.914Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:39.914Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:40.090Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:40.093Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:40.090Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:40.093Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:40.206Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:40.315Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:40.385Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:40.385Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:40.480Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:40.501Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:40.680Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:40.681Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:40.681Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:40.774Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:40.775Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:40.793Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:08:40.794Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:40.794Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:40.873Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:40.873Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:40.956Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:40.956Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:41.025Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:41.068Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:41.098Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:41.098Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:41.150Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:41.183Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:41.183Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:41.240Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:41.240Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:41.270Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:41.603Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:08:41.603Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:08:41.680Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:42.231Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:42.231Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:42.332Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:42.372Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:42.550Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:42.611Z [Playwright-Tests] info: Running test: should remove a product from the cart
+2026-05-29T08:08:42.612Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:42.612Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:42.772Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:42.772Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:42.874Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:42.897Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:42.898Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:42.902Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:43.048Z [Playwright-Tests] info: Removing product "Sauce Labs Backpack" from cart
+2026-05-29T08:08:43.049Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='cart_item']//button
+2026-05-29T08:08:43.122Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:43.605Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:44.357Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:44.468Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:44.468Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:44.601Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:44.674Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:44.839Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:44.840Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:44.840Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:44.994Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:44.994Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:45.110Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:45.110Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:45.223Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:45.224Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:45.284Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:45.285Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:45.293Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:45.338Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:45.359Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:45.392Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:45.392Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:45.403Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:45.523Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:45.523Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:45.569Z [Playwright-Tests] info: Running test: should sort products by price (low to high)
+2026-05-29T08:08:45.639Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:46.063Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:46.839Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:46.839Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:46.915Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:46.960Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:47.153Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:47.692Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:47.692Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:47.822Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:47.871Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:48.205Z [Playwright-Tests] info: Running test: should complete the checkout process
+2026-05-29T08:08:48.205Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:48.205Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:48.513Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:48.513Z [Playwright-Tests] info: Clicking on element .shopping_cart_link
+2026-05-29T08:08:48.865Z [Playwright-Tests] info: Navigating to the checkout page
+2026-05-29T08:08:48.866Z [Playwright-Tests] info: Clicking on element #checkout
+2026-05-29T08:08:48.898Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:49.153Z [Playwright-Tests] info: Filling checkout information
+2026-05-29T08:08:49.154Z [Playwright-Tests] info: Filling input #first-name with text "John"
+2026-05-29T08:08:49.225Z [Playwright-Tests] info: Filling input #last-name with text "Doe"
+2026-05-29T08:08:49.278Z [Playwright-Tests] info: Filling input #postal-code with text "12345"
+2026-05-29T08:08:49.344Z [Playwright-Tests] info: Continuing checkout
+2026-05-29T08:08:49.345Z [Playwright-Tests] info: Clicking on element #continue
+2026-05-29T08:08:49.618Z [Playwright-Tests] info: Finishing checkout
+2026-05-29T08:08:49.618Z [Playwright-Tests] info: Clicking on element #finish
+2026-05-29T08:08:49.777Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:49.777Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:49.872Z [Playwright-Tests] info: Getting text from element .complete-header
+2026-05-29T08:08:49.940Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:50.033Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:50.254Z [Playwright-Tests] info: Running test: should sort products by price (low to high)
+2026-05-29T08:08:50.632Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:51.284Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:51.284Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:51.404Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:51.469Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:51.782Z [Playwright-Tests] info: Running test: should be able to login and logout
+2026-05-29T08:08:53.387Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:53.816Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:53.816Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:53.871Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:53.903Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:54.183Z [Playwright-Tests] info: Running test: should sort products by price (low to high)

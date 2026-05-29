@@ -1,0 +1,6 @@
+2026-05-29T08:08:09.887Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:11.079Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:11.079Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:11.178Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:11.217Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:11.374Z [Playwright-Tests] info: Running test: should sort products by price (low to high)

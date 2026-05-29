@@ -1,0 +1,10 @@
+2026-05-29T08:08:34.138Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:35.069Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:35.070Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:35.155Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:35.181Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:35.321Z [Playwright-Tests] info: Running test: should add a product to the cart
+2026-05-29T08:08:35.321Z [Playwright-Tests] info: Adding product "Sauce Labs Backpack" to cart
+2026-05-29T08:08:35.322Z [Playwright-Tests] info: Clicking on element //div[text()='Sauce Labs Backpack']/ancestor::div[@class='inventory_item']//button
+2026-05-29T08:08:35.366Z [Playwright-Tests] info: Navigating to the shopping cart
+2026-05-29T08:08:35.367Z [Playwright-Tests] info: Clicking on element .shopping_cart_link

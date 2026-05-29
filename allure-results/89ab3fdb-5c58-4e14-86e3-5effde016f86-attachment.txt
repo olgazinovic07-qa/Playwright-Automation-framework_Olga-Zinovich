@@ -1,0 +1,6 @@
+2026-05-29T08:08:06.370Z [Playwright-Tests] info: Navigating to https://www.saucedemo.com/
+2026-05-29T08:08:08.161Z [Playwright-Tests] info: Attempting to log in with username: standard_user
+2026-05-29T08:08:08.162Z [Playwright-Tests] info: Filling input #user-name with text "standard_user"
+2026-05-29T08:08:08.244Z [Playwright-Tests] info: Filling input #password with text "secret_sauce"
+2026-05-29T08:08:08.271Z [Playwright-Tests] info: Clicking on element #login-button
+2026-05-29T08:08:08.446Z [Playwright-Tests] info: Running test: should be able to login and logout
